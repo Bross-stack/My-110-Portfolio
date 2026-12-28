@@ -187,7 +187,7 @@ The following screenshots demonstrate the system interface and its main features
 
 The video demonstration presents the implementation and functionality of the portfolio website, including the public interface, Admin Dashboard, and project management features.
 
-**Video Demonstration Link:** [Insert Video Link]
+**Video Demonstration Link:** [https://drive.google.com/file/d/1dr89Y7DGNz2oEXc449emXmOMqp0IDJgY/view?usp=sharing]
 
 ## GitHub Repository
 
